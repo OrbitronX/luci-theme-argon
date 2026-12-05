@@ -14,8 +14,8 @@ on:
       - "Makefile"
       - ".github/workflows/compile_apk.yml"
 env:
-  TZ: Asia/Shanghai
-  SDK_URL: https://downloads.openwrt.org/snapshots/targets/x86/64/openwrt-sdk-x86-64_gcc-14.4.0_musl.Linux-x86_64.tar.zst
+  TZ: Europe/Athens
+  SDK_URL: https://downloads.openwrt.org/snapshots/targets/x86/64/openwrt-sdk-x86-64_gcc-15.3.0_musl.Linux-x86_64.tar.zst
   SDK_PATH: sdk
 
 jobs:
